@@ -1,0 +1,64 @@
+Test 2 sequential - 15 windows of 2 s (0-30 s), 1200 epochs each = 18000 total
+  window 0 [0-2 s]  Adam     1  total=4.909e+01  pde=2.027e+01  ic=6.468e-01  mass=1.502e+00  [1 s]
+  window 0 [0-2 s]  Adam  1000  total=4.741e-01  pde=1.419e-01  ic=1.288e-02  mass=5.845e-03  [130 s]
+  window 0 [0-2 s]  Adam  2000  total=3.872e-01  pde=1.200e-01  ic=9.005e-03  mass=8.564e-03  [259 s]
+  window 0 [0-2 s]  Adam  3000  total=8.316e-01  pde=5.531e-01  ic=1.241e-02  mass=2.671e-03  [384 s]
+  window 0 [0-2 s]  Adam  4000  total=6.659e-02  pde=1.269e-02  ic=2.639e-03  mass=7.881e-05  [511 s]
+  window 0 [0-2 s]  Adam  5000  total=1.307e-01  pde=3.774e-02  ic=4.566e-03  mass=3.150e-06  [638 s]
+  window 0 [0-2 s]  Adam  6000  total=6.919e-02  pde=1.346e-02  ic=2.745e-03  mass=6.289e-05  [766 s]
+  window 0 [0-2 s]  Adam  7000  total=3.969e-02  pde=9.518e-03  ic=1.435e-03  mass=1.371e-04  [892 s]
+  window 0 [0-2 s]  Adam  8000  total=5.392e-02  pde=1.059e-02  ic=2.036e-03  mass=2.414e-04  [1017 s]
+  window 0 L-BFGS done  total=2.365e+00
+  window 1 [2-4 s]  Adam     1  total=8.992e-01  pde=4.487e-02  ic=4.246e-02  mass=5.049e-04  [1020 s]
+  window 1 [2-4 s]  Adam  1000  total=5.323e-03  pde=4.062e-03  ic=5.711e-05  mass=1.629e-06  [1146 s]
+  window 1 L-BFGS done  total=3.963e-03
+  window 2 [4-6 s]  Adam     1  total=4.352e-01  pde=3.555e-03  ic=2.158e-02  mass=1.029e-06  [1190 s]
+  window 2 [4-6 s]  Adam  1000  total=6.937e-03  pde=5.535e-03  ic=5.698e-05  mass=3.357e-07  [1315 s]
+  window 2 L-BFGS done  total=4.805e-03
+  window 3 [6-8 s]  Adam     1  total=3.588e-01  pde=4.208e-03  ic=1.772e-02  mass=1.293e-06  [1364 s]
+  window 3 [6-8 s]  Adam  1000  total=2.715e-02  pde=1.839e-02  ic=4.262e-04  mass=3.479e-06  [1493 s]
+  window 3 L-BFGS done  total=2.264e-02
+  window 4 [8-10 s]  Adam     1  total=3.548e-01  pde=1.825e-02  ic=1.680e-02  mass=1.652e-05  [1539 s]
+  window 4 [8-10 s]  Adam  1000  total=4.557e-02  pde=3.364e-02  ic=5.386e-04  mass=3.413e-05  [1664 s]
+  window 4 L-BFGS done  total=4.885e-02
+  window 5 [10-12 s]  Adam     1  total=5.146e-01  pde=3.445e-02  ic=2.394e-02  mass=6.007e-05  [1696 s]
+  window 5 [10-12 s]  Adam  1000  total=3.707e-02  pde=2.557e-02  ic=5.039e-04  mass=1.229e-04  [1827 s]
+  window 5 L-BFGS done  total=2.641e-02
+  window 6 [12-14 s]  Adam     1  total=3.963e-01  pde=2.763e-02  ic=1.827e-02  mass=2.868e-04  [1872 s]
+  window 6 [12-14 s]  Adam  1000  total=3.505e-02  pde=2.638e-02  ic=3.661e-04  mass=1.201e-04  [2011 s]
+  window 6 L-BFGS done  total=3.593e-02
+  window 7 [14-16 s]  Adam     1  total=2.935e-01  pde=2.671e-02  ic=1.326e-02  mass=1.417e-04  [2046 s]
+  window 7 [14-16 s]  Adam  1000  total=3.567e-02  pde=2.847e-02  ic=3.371e-04  mass=3.588e-05  [2177 s]
+  window 7 L-BFGS done  total=3.419e-02
+  window 8 [16-18 s]  Adam     1  total=2.919e-01  pde=2.665e-02  ic=1.323e-02  mass=5.488e-05  [2208 s]
+  window 8 [16-18 s]  Adam  1000  total=2.982e-02  pde=2.313e-02  ic=3.268e-04  mass=1.347e-05  [2342 s]
+  window 8 L-BFGS done  total=3.070e-02
+  window 9 [18-20 s]  Adam     1  total=2.391e-01  pde=2.495e-02  ic=1.070e-02  mass=1.737e-05  [2373 s]
+  window 9 [18-20 s]  Adam  1000  total=2.112e-02  pde=1.798e-02  ic=1.483e-04  mass=1.623e-05  [2504 s]
+  window 9 L-BFGS done  total=1.063e-02
+  window 10 [20-22 s]  Adam     1  total=1.929e-01  pde=1.860e-02  ic=8.706e-03  mass=1.682e-05  [2553 s]
+  window 10 [20-22 s]  Adam  1000  total=1.411e-02  pde=1.093e-02  ic=1.577e-04  mass=4.080e-07  [2688 s]
+  window 10 L-BFGS done  total=1.379e-02
+  window 11 [22-24 s]  Adam     1  total=1.452e-01  pde=1.125e-02  ic=6.698e-03  mass=1.568e-06  [2739 s]
+  window 11 [22-24 s]  Adam  1000  total=2.052e-02  pde=1.316e-02  ic=3.014e-04  mass=1.253e-05  [2872 s]
+  window 11 L-BFGS done  total=9.516e-03
+  window 12 [24-26 s]  Adam     1  total=1.580e-01  pde=7.197e-03  ic=7.516e-03  mass=9.641e-06  [2918 s]
+  window 12 [24-26 s]  Adam  1000  total=1.211e-02  pde=1.047e-02  ic=7.364e-05  mass=6.119e-07  [3049 s]
+  window 12 L-BFGS done  total=7.070e-03
+  window 13 [26-28 s]  Adam     1  total=1.319e-01  pde=6.394e-03  ic=6.267e-03  mass=2.299e-06  [3096 s]
+  window 13 [26-28 s]  Adam  1000  total=1.179e-02  pde=9.433e-03  ic=1.174e-04  mass=3.349e-07  [3221 s]
+  window 13 L-BFGS done  total=7.208e-03
+  window 14 [28-30 s]  Adam     1  total=1.140e-01  pde=7.828e-03  ic=5.308e-03  mass=3.069e-06  [3267 s]
+  window 14 [28-30 s]  Adam  1000  total=9.619e-03  pde=6.873e-03  ic=1.366e-04  mass=1.189e-06  [3399 s]
+  window 14 L-BFGS done  total=6.523e-03
+training=3447 s, 394830 parameters in total
+ gauge   x (m)   RMSE vs FV   RMSE vs exp   FV vs exp
+    G4     4.0       0.0246        0.0615      0.0551
+   G10    10.0       0.0211        0.0583      0.0667
+   G13    13.0       0.0164        0.0209      0.0166
+   G14    14.0       0.0293        0.0897      0.0640
+   G15    15.0       0.0422        0.1058      0.0788
+   G20    20.0       0.0395        0.0751      0.0458
+profile RMSE vs FV (m): {'1.0': 0.0156, '2.0': 0.0181, '5.0': 0.0135, '10.0': 0.0376, '15.0': 0.0507, '20.0': 0.0368}
+mass budget |M + outflow - M0| / M0: max 0.0417, at t = 30.0 s: -0.0417
+FV reference: 0.38 s

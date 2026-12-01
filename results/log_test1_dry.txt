@@ -1,0 +1,14 @@
+Adam      1 total=1.095e+01 pde=3.638e-01 ic=4.087e-01 bc=1.476e-01 masse=9.324e-02 [0s]
+Adam   2500 total=1.798e-01 pde=2.679e-02 ic=7.411e-03 bc=4.798e-04 masse=2.194e-06 [196s]
+Adam   5000 total=6.395e-02 pde=1.968e-02 ic=2.138e-03 bc=1.145e-04 masse=3.614e-05 [394s]
+Adam   7500 total=3.176e-02 pde=4.014e-03 ic=1.343e-03 bc=8.807e-05 masse=2.341e-07 [592s]
+Adam  10000 total=1.992e-02 pde=2.091e-03 ic=8.712e-04 bc=3.374e-05 masse=6.792e-06 [785s]
+Adam  12500 total=2.571e-01 pde=5.437e-03 ic=1.256e-02 bc=4.183e-05 masse=3.273e-07 [977s]
+Adam  15000 total=2.165e-02 pde=6.543e-04 ic=1.045e-03 bc=4.064e-06 masse=4.475e-06 [1172s]
+L-BFGS fin  total=1.158e-03 pde=3.647e-04 ic=3.868e-05 masse=8.289e-08
+t= 1.0s RMSE_h=0.0674 m  MAE_h=0.0258 m  RMSE_q=0.505 m2/s  RMSE_u(zone mouillée)=0.185 m/s
+t= 3.0s RMSE_h=0.0429 m  MAE_h=0.0262 m  RMSE_q=0.356 m2/s  RMSE_u(zone mouillée)=0.118 m/s
+t= 5.0s RMSE_h=0.0402 m  MAE_h=0.0285 m  RMSE_q=0.333 m2/s  RMSE_u(zone mouillée)=0.112 m/s
+t=10.0s RMSE_h=0.0358 m  MAE_h=0.0260 m  RMSE_q=0.250 m2/s  RMSE_u(zone mouillée)=0.062 m/s
+erreur de masse (%): {'0.0': 0.131, '1.0': 0.036, '2.0': 0.031, '3.0': 0.039, '4.0': 0.026, '5.0': -0.011}
+paramètres=16962  temps total=1196s (Adam 1172s)

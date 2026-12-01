@@ -1,0 +1,30 @@
+Test 2 - bump, variant dry, window 0-10 s, 15000 Adam epochs + 300 L-BFGS, seed 0
+  Adam      1  total=1.035e+01  pde=3.420e+00  ic=3.199e-01  bc=2.646e-02  mass=2.710e-02  [0 s]
+  Adam   1000  total=3.178e-01  pde=7.185e-02  ic=9.570e-03  bc=4.465e-04  mass=5.004e-03  [131 s]
+  Adam   2000  total=9.185e-01  pde=1.350e-01  ic=3.616e-02  bc=6.979e-04  mass=5.338e-03  [254 s]
+  Adam   3000  total=2.126e-01  pde=1.018e-01  ic=5.400e-03  bc=1.186e-04  mass=1.661e-04  [384 s]
+  Adam   4000  total=1.256e-01  pde=6.266e-02  ic=2.559e-03  bc=1.150e-03  mass=2.422e-05  [521 s]
+  Adam   5000  total=2.556e-01  pde=5.171e-02  ic=9.791e-03  bc=6.232e-04  mass=1.876e-04  [651 s]
+  Adam   6000  total=8.674e-02  pde=5.526e-02  ic=1.322e-03  bc=4.510e-05  mass=4.587e-04  [779 s]
+  Adam   7000  total=7.356e-02  pde=4.598e-02  ic=1.324e-03  bc=3.328e-05  mass=7.752e-05  [912 s]
+  Adam   8000  total=7.319e-02  pde=4.284e-02  ic=1.392e-03  bc=1.514e-04  mass=9.875e-05  [1037 s]
+  Adam   9000  total=1.060e-01  pde=4.372e-02  ic=2.765e-03  bc=6.093e-04  mass=9.249e-05  [1160 s]
+  Adam  10000  total=6.826e-02  pde=3.825e-02  ic=1.478e-03  bc=1.276e-05  mass=3.235e-05  [1286 s]
+  Adam  11000  total=5.913e-02  pde=3.262e-02  ic=1.256e-03  bc=3.690e-05  mass=1.023e-04  [1420 s]
+  Adam  12000  total=6.478e-02  pde=3.214e-02  ic=1.547e-03  bc=2.958e-05  mass=1.403e-04  [1556 s]
+  Adam  13000  total=5.779e-02  pde=3.254e-02  ic=1.184e-03  bc=1.616e-05  mass=1.418e-04  [1693 s]
+  Adam  14000  total=4.591e-02  pde=2.955e-02  ic=5.308e-04  bc=1.463e-05  mass=5.593e-04  [1828 s]
+  Adam  15000  total=4.693e-02  pde=3.112e-02  ic=3.883e-04  bc=3.996e-05  mass=7.651e-04  [1964 s]
+  L-BFGS done  total=8.741e-02  pde=6.827e-02  ic=9.272e-04  mass=2.083e-05
+parameters=26322  training=1973 s
+ gauge   x (m)   RMSE vs FV   RMSE vs exp   FV vs exp
+    G2     2.0       0.0212        0.0480      0.0410
+    G4     4.0       0.0251        0.0290      0.0240
+    G8     8.0       0.0891        0.0396      0.0810
+   G10    10.0       0.2043        0.1015      0.1273
+   G11    11.0       0.2032        0.1452      0.0921
+   G13    13.0       0.0550        0.0497      0.0130
+   G20    20.0       0.0300        0.0336      0.0183
+profile RMSE vs FV (m): {'1.0': 0.007, '2.0': 0.0116, '5.0': 0.0462, '10.0': 0.0945}
+mass budget |M + outflow - M0| / M0: max 0.0114, at t = 10.0 s: -0.0114
+FV reference: 0.13 s, 999 steps
